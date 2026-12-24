@@ -49,9 +49,9 @@ I build, train, ship, and automate — end to end 🚀
 
 ## 📈 GitHub Stats
 
-![Leon's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical)
+![Leon's GitHub stats](https://github-readme-stats.vercel.app/api?username=leonzhu-dev&show_icons=true&theme=radical)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=leonzhu-dev&layout=compact&theme=radical)
 
 ---
 
